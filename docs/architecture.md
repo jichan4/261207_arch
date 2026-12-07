@@ -106,7 +106,14 @@ flowchart LR
 
 ## Draw.io 아키텍처 도식 결과
 
-- [원본 요청 결과 (.drawio)](https://github.com/jichan4/261207_arch/blob/main/docs/architecture-original.drawio)
-- [개선 요청 결과 (.drawio)](https://github.com/jichan4/261207_arch/blob/main/docs/architecture-improved.drawio)
+### 원본 요청 결과
 
-두 파일은 draw.io에서 열고 편집할 수 있는 XML 도식이다. 개선 버전은 애플리케이션 및 DB 서브넷을 분리하고 관리 책임 설명을 추가한다.
+- [draw.io 편집기에서 열기](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fjichan4%2F261207_arch%2Fmain%2Fdocs%2Farchitecture-original.drawio)
+- [GitHub 원본 파일](https://github.com/jichan4/261207_arch/blob/main/docs/architecture-original.drawio)
+
+### 개선 요청 결과
+
+- [draw.io 편집기에서 열기](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fjichan4%2F261207_arch%2Fmain%2Fdocs%2Farchitecture-improved.drawio)
+- [GitHub 원본 파일](https://github.com/jichan4/261207_arch/blob/main/docs/architecture-improved.drawio)
+
+두 파일은 draw.io에서 편집할 수 있는 XML 도식이다. 개선 버전은 애플리케이션 및 DB 서브넷을 분리하고 관리 책임 설명을 추가한다.
