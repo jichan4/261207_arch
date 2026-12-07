@@ -117,3 +117,10 @@ flowchart LR
 - [GitHub 원본 파일](https://github.com/jichan4/261207_arch/blob/main/docs/architecture-improved.drawio)
 
 두 파일은 draw.io에서 편집할 수 있는 XML 도식이다. 개선 버전은 애플리케이션 및 DB 서브넷을 분리하고 관리 책임 설명을 추가한다.
+
+### Kubernetes (Amazon EKS) 적용 결과
+
+- [draw.io 편집기에서 열기](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fjichan4%2F261207_arch%2Fmain%2Fdocs%2Farchitecture-eks.drawio)
+- [GitHub 원본 파일](https://github.com/jichan4/261207_arch/blob/main/docs/architecture-eks.drawio)
+
+기존 AWS4 아이콘과 Kubernetes 논리 구성 요소를 사용한 설계 예시이다. AWS 2026 Kit 적용은 확인되지 않아 보류한다. ALB는 IP 타깃 모드이며 두 AZ의 퍼블릭 서브넷에 연결된다. 점선은 제어 관계 또는 동기 복제이다.
